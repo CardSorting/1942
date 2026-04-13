@@ -1,0 +1,5 @@
+/Users/bozoegg/Desktop/1942/obj/Debug/net6.0/1942.csproj.AssemblyReference.cache
+/Users/bozoegg/Desktop/1942/obj/Debug/net6.0/1942.GeneratedMSBuildEditorConfig.editorconfig
+/Users/bozoegg/Desktop/1942/obj/Debug/net6.0/1942.AssemblyInfoInputs.cache
+/Users/bozoegg/Desktop/1942/obj/Debug/net6.0/1942.AssemblyInfo.cs
+/Users/bozoegg/Desktop/1942/obj/Debug/net6.0/1942.csproj.CoreCompileInputs.cache
